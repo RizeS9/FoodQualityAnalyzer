@@ -1,0 +1,137 @@
+[
+  {
+    "StorageTemperature": 4.0,
+    "Humidity": 80.0,
+    "ProductCategory": "Овощ",
+    "Name": "Морковь",
+    "DaysUntilExpiration": 5,
+    "MaxShelfLife": 14,
+    "Type": "Vegetable"
+  },
+  {
+    "StorageTemperature": 3.0,
+    "Humidity": 85.0,
+    "ProductCategory": "Овощ",
+    "Name": "Капуста",
+    "DaysUntilExpiration": 10,
+    "MaxShelfLife": 21,
+    "Type": "Vegetable"
+  },
+  {
+    "StorageTemperature": 5.0,
+    "Humidity": 90.0,
+    "ProductCategory": "Овощ",
+    "Name": "Огурец",
+    "DaysUntilExpiration": 3,
+    "MaxShelfLife": 7,
+    "Type": "Vegetable"
+  },
+  {
+    "StorageTemperature": 6.0,
+    "Humidity": 75.0,
+    "ProductCategory": "Овощ",
+    "Name": "Картофель",
+    "DaysUntilExpiration": 20,
+    "MaxShelfLife": 30,
+    "Type": "Vegetable"
+  },
+  {
+    "SugarLevel": 10.0,
+    "Ripeness": 80.0,
+    "ProductCategory": "Фрукт",
+    "Name": "Яблоко",
+    "DaysUntilExpiration": 7,
+    "MaxShelfLife": 14,
+    "Type": "Fruit"
+  },
+  {
+    "SugarLevel": 12.0,
+    "Ripeness": 70.0,
+    "ProductCategory": "Фрукт",
+    "Name": "Банан",
+    "DaysUntilExpiration": 4,
+    "MaxShelfLife": 10,
+    "Type": "Fruit"
+  },
+  {
+    "SugarLevel": 9.0,
+    "Ripeness": 85.0,
+    "ProductCategory": "Фрукт",
+    "Name": "Апельсин",
+    "DaysUntilExpiration": 12,
+    "MaxShelfLife": 20,
+    "Type": "Fruit"
+  },
+  {
+    "SugarLevel": 11.0,
+    "Ripeness": 75.0,
+    "ProductCategory": "Фрукт",
+    "Name": "Груша",
+    "DaysUntilExpiration": 6,
+    "MaxShelfLife": 12,
+    "Type": "Fruit"
+  },
+  {
+    "FatContent": 15.0,
+    "StorageTemperature": 2.0,
+    "ProductCategory": "Мясо",
+    "Name": "Говядина",
+    "DaysUntilExpiration": 2,
+    "MaxShelfLife": 5,
+    "Type": "Meat"
+  },
+  {
+    "FatContent": 20.0,
+    "StorageTemperature": 3.0,
+    "ProductCategory": "Мясо",
+    "Name": "Свинина",
+    "DaysUntilExpiration": 3,
+    "MaxShelfLife": 6,
+    "Type": "Meat"
+  },
+  {
+    "FatContent": 8.0,
+    "StorageTemperature": 2.0,
+    "ProductCategory": "Мясо",
+    "Name": "Курица",
+    "DaysUntilExpiration": 1,
+    "MaxShelfLife": 4,
+    "Type": "Meat"
+  },
+  {
+    "FatContent": 12.0,
+    "StorageTemperature": 2.0,
+    "ProductCategory": "Мясо",
+    "Name": "Индейка",
+    "DaysUntilExpiration": 2,
+    "MaxShelfLife": 5,
+    "Type": "Meat"
+  },
+  {
+    "Moisture": 38.0,
+    "GlutenLevel": 10.0,
+    "ProductCategory": "Выпечка",
+    "Name": "Батон",
+    "DaysUntilExpiration": 2,
+    "MaxShelfLife": 5,
+    "Type": "Bakery"
+  },
+  {
+    "Moisture": 35.0,
+    "GlutenLevel": 9.0,
+    "ProductCategory": "Выпечка",
+    "Name": "Булочка",
+    "DaysUntilExpiration": 1,
+    "MaxShelfLife": 3,
+    "Type": "Bakery"
+  },
+  {
+    "Moisture": 32.0,
+    "GlutenLevel": 11.0,
+    "ProductCategory": "Выпечка",
+    "Name": "Круассан",
+    "DaysUntilExpiration": 3,
+    "MaxShelfLife": 6,
+    "Type": "Bakery"
+  }
+]

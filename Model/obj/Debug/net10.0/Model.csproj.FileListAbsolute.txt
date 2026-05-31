@@ -1,0 +1,12 @@
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\bin\Debug\net10.0\Model.deps.json
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\bin\Debug\net10.0\Model.dll
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\bin\Debug\net10.0\Model.pdb
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.csproj.AssemblyReference.cache
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.AssemblyInfoInputs.cache
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.AssemblyInfo.cs
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.csproj.CoreCompileInputs.cache
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.dll
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\refint\Model.dll
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\Model.pdb
+C:\Users\Werzz\OneDrive\Desktop\FoodQualityAnalyzer\Model\obj\Debug\net10.0\ref\Model.dll

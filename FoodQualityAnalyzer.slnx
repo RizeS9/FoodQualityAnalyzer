@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FoodQualityAnalyzer/FoodQualityAnalyzer.csproj" />
+  <Project Path="Model/Model.csproj" />
+</Solution>
